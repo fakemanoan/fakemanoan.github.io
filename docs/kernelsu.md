@@ -3,11 +3,11 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: default
-title: "KernelSU"
+title: "KernelSU Support"
 ---
 [ <-- Back](../)
-# Kernel SU support for Exynos 7420
-Kernel SU is a kernel root soultion. This is different from Magisk you install via a ZIP.
+# KernelSU support for Exynos 7420
+KernelSU is a kernel root soultion. This is different from Magisk you install via a ZIP.
 
 KernelSU can be harder for apps to detect, meaning you have a greater chance of passing Play Integrity and root checks.
 
@@ -20,9 +20,9 @@ Because this is an unofficial port, we cannot just use the regular KernelSU mana
 
 We require v3.1.0 for the version currently baked into my ROMs. This can be found here:
 
-[v3.1.0 KernelSU Manager Download](https://github.com/backslashxx/KernelSU/releases/tag/v3.1.0)
+[v3.1.0 32302 KernelSU Manager Download (Mirrored from @backslashxx)](https://github.com/fakemanoan/LineageOS-Releases/releases/download/KernelSU_Legacy_3.1.0_32302/KernelSU_v3.1.0_32302-release.apk)
 
-After you have installed that, you can use KernelSU as normal. 
+After you install the manager above, you can use KernelSU as normal. 
 
 KernelSU is built into all of my ROMs by default. I currently do not offer a boot image without KernelSU. 
 
